@@ -19,7 +19,7 @@ Edit [device/brcm/rpi4/vendor.prop](https://github.com/raspberry-vanilla/android
 
 ```
 # Display
-debug.drm.mode.force=800x400
+debug.drm.mode.force=800x480
 ```
 
 Edit [device/brcm/rpi4/BoardConfig.mk](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-13.0/BoardConfig.mk) and change the following line.
