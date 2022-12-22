@@ -1,1 +1,21 @@
-### How to enable SPI, I2C, and I2S interfaces
+### How to enable I2C, I2S, and SPI interfaces
+
+Edit [device/brcm/rpi4/boot/config.txt](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-13.0/boot/config.txt) and uncomment following line under relevant section.
+
+**I2C**
+```
+# I2C
+dtparam=i2c_arm=on
+```
+
+**I2S**
+```
+# I2S
+dtparam=i2s=on
+```
+
+**SPI**
+```
+# SPI
+dtparam=spi=on
+```
