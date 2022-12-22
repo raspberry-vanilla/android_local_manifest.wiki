@@ -4,18 +4,21 @@
 
 **3.5mm jack**
 ```
+# Audio
 persist.audio.pcm.card=0
 persist.audio.hdmi.device=
 ```
 
 **HDMI0**
 ```
+# Audio
 persist.audio.pcm.card=1
 persist.audio.hdmi.device=vc4hdmi0
 ```
 
 **HDMI1**
 ```
+# Audio
 persist.audio.pcm.card=1
 persist.audio.hdmi.device=vc4hdmi1
 ```
