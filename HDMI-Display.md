@@ -1,0 +1,1 @@
+### How to change HDMI display resolution/density
