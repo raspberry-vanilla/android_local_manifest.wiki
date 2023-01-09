@@ -1,4 +1,4 @@
-### How to enable experimental H.264 hardware video decoding
+### How to enable H.264 hardware video decoding & encoding
 
 Edit [device/brcm/rpi4/media/media_codecs.xml](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-13.0/media/media_codecs.xml) and uncomment following line.
 
