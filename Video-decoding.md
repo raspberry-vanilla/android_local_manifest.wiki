@@ -8,10 +8,10 @@ Edit [device/brcm/rpi4/vendor.prop](https://github.com/raspberry-vanilla/android
 
 ```
 # FFmpeg
-persist.ffmpeg_codec2.v4l2.h264=false
-persist.ffmpeg_codec2.v4l2.h265=true
 persist.ffmpeg_codec2.rank.audio=16
 persist.ffmpeg_codec2.rank.video=256
+persist.ffmpeg_codec2.v4l2.h264=false
+persist.ffmpeg_codec2.v4l2.h265=true
 ```
 ```
 # V4L2
