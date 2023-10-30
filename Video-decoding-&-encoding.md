@@ -4,7 +4,7 @@ It is possible to use Android software audio/video decoders & encoders, FFmpeg s
 
 With the following default settings Android software audio decoders & encoders are preferred over FFmpeg software audio decoders, FFmpeg software video decoders are preferred over Android software video decoders, FFmpeg H.265 hardware decoder is used, and v4l2_codec2 H.264 hardware video decoder & encoder is preferred over others.
 
-Edit [device/brcm/rpi4/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-13.0/vendor.prop) and adjust values of following properties.
+Edit [device/brcm/rpi4/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-14.0/vendor.prop) and adjust values of following properties.
 
 ```
 # FFmpeg
