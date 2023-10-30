@@ -2,7 +2,7 @@
 
 HDMI0 is used for HDMI-CEC by default.
 
-Edit [device/brcm/rpi4/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-13.0/vendor.prop) and change the following line to change the HDMI-CEC device.
+Edit [device/brcm/rpi4/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-14.0/vendor.prop) and change the following line to change the HDMI-CEC device.
 
 **HDMI0:**
 ```
