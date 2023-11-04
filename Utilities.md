@@ -1,4 +1,4 @@
-### How to boot include additional utilities
+### How to include additional utilities
 
 Raspberry Vanilla provides several utilities that can be useful for development purposes. These are not included in the build by default.
 
