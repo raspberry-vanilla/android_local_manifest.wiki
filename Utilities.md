@@ -1,3 +1,5 @@
+### How to boot include additional utilities
+
 Raspberry Vanilla provides several utilities that can be useful for development purposes. These are not included in the build by default.
 
 1. Add manifest fragment:
