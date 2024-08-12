@@ -1,3 +1,3 @@
-### How to boot from USB device
+### How to boot from USB/NVME device
 
-Edit [device/brcm/rpi4/ramdisk/fstab.rpi4](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-14.0/ramdisk/fstab.rpi4) and change `/dev/block/mmcblk0p*` entries to `/dev/block/sda*` for system, vendor, and data partitions.
+Edit [device/brcm/rpi5/ramdisk/fstab.rpi5](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-14.0/ramdisk/fstab.rpi5) and change `/dev/block/mmcblk0p*` entries to `/dev/block/sda*` (USB) or `/dev/block/nvme0n1p*` (NVME) for system, vendor, and data partitions.
