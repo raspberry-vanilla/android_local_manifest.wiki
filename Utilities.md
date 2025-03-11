@@ -4,7 +4,7 @@ Raspberry Vanilla provides several utilities that can be useful for development 
 
 1. Add manifest fragment:
 ```
-curl -o .repo/local_manifests/manifest_utilities.xml -L https://raw.githubusercontent.com/raspberry-vanilla/android_local_manifest/android-14.0/manifest_utilities.xml
+curl -o .repo/local_manifests/manifest_utilities.xml -L https://raw.githubusercontent.com/raspberry-vanilla/android_local_manifest/android-15.0/manifest_utilities.xml
 ```
 
 2. Sync source code:
@@ -36,5 +36,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     cec-ctl \
     ir-keytable \
+    media-ctl \
     v4l2-ctl
 ```
