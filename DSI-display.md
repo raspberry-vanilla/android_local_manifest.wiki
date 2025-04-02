@@ -1,4 +1,4 @@
-### How to use the official 7" DSI Touch Display
+### How to use the official Raspberry Pi 7" Touch Display 
 
 Any HDMI display should be disconnected when using the DSI display.
 
@@ -30,7 +30,7 @@ TARGET_SCREEN_DENSITY := 120
 
 ***
 
-### How to use the official 7" DSI Touch Display 2
+### How to use the official Raspberry Pi 7" Touch Display 2
 
 Any HDMI display should be disconnected when using the DSI display.
 
