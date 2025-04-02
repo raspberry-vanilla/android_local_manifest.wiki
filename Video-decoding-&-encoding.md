@@ -1,4 +1,4 @@
-### How to enable H.265 hardware video decoding and H.264 hardware video decoding & encoding
+### How to enable H.264 hardware video decoding & encoding and H.265 hardware video decoding
 
 It is possible to use Android software audio/video decoders & encoders, FFmpeg software audio/video decoders, FFmpeg H.264/H.265 hardware video decoders, or v4l2_codec2 H.264 hardware video decoder & encoder. Codec ranks are use to determine which decoder/encoder is used. Default rank for Android software video decoders & encoders is `512` and software audio decoders & encoders is `8`. Use a higher rank (smaller value) to prefer some other decoder & encoder.
 
