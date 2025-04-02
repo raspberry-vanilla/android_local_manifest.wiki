@@ -17,7 +17,7 @@ Edit [device/brcm/rpi5/device.mk](https://github.com/raspberry-vanilla/android_d
 ```
 # DRM modetest
 PRODUCT_PACKAGES += \
-    modetest
+    modetest.vendor
 ```
 
 ```
