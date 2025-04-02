@@ -1,34 +1,34 @@
 ### How to change audio output device
 
-3.5mm jack is used for audio output by default.
+On `rpi4` 3.5mm jack is used for audio output by default. On `rpi5` HDMI0 is used for audio output by default.
 
 Edit [device/brcm/rpi4/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi4/blob/android-15.0/vendor.prop) and change/add the following lines to change the audio output device.
 
 **3.5mm jack:**
 ```
 # Audio
-persist.audio.pcm.card=0
+persist.vendor.audio.device=jack
 ro.hardware.audio.primary=rpi
 ```
 
 **HDMI0:**
 ```
 # Audio
-persist.audio.hdmi.device=vc4hdmi0
+persist.vendor.audio.hdmi.device=vc4hdmi0
 ro.hardware.audio.primary=rpi_hdmi
 ```
 
 **HDMI1:**
 ```
 # Audio
-persist.audio.hdmi.device=vc4hdmi1
+persist.vendor.audio.hdmi.device=vc4hdmi1
 ro.hardware.audio.primary=rpi_hdmi
 ```
 
 **DAC:**
 ```
 # Audio
-persist.audio.pcm.card=3
+persist.vendor.audio.device=dac
 ro.hardware.audio.primary=rpi
 ```
 
