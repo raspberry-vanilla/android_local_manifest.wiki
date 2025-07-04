@@ -6,7 +6,7 @@ With the following default settings Android software audio decoders & encoders a
 
 `rpi4` has H.264 hardware video decoder & encoder and H.265 hardware video decoder. `rpi5` has H.265 hardware video decoder.
 
-Edit [device/brcm/rpi5/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-15.0/vendor.prop) and adjust values of following properties.
+Edit [device/brcm/rpi5/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/vendor.prop) and adjust values of following properties.
 
 ```
 # FFmpeg
