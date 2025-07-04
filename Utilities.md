@@ -4,7 +4,7 @@ AOSP and Raspberry Vanilla provide several command line utilities that can be us
 
 1. Add manifest fragment:
 ```
-curl -o .repo/local_manifests/manifest_utilities.xml -L https://raw.githubusercontent.com/raspberry-vanilla/android_local_manifest/android-15.0/manifest_utilities.xml
+curl -o .repo/local_manifests/manifest_utilities.xml -L https://raw.githubusercontent.com/raspberry-vanilla/android_local_manifest/android-16.0/manifest_utilities.xml
 ```
 
 2. Sync source code:
@@ -12,7 +12,7 @@ curl -o .repo/local_manifests/manifest_utilities.xml -L https://raw.githubuserco
 repo sync
 ```
 
-Edit [device/brcm/rpi5/device.mk](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-15.0/device.mk) and add following lines to include the utilities.
+Edit [device/brcm/rpi5/device.mk](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/device.mk) and add following lines to include the utilities.
 
 ```
 # ALSA utils
