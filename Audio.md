@@ -8,28 +8,24 @@ Edit [device/brcm/rpi5/vendor.prop](https://github.com/raspberry-vanilla/android
 ```
 # Audio
 persist.vendor.audio.device=jack
-ro.hardware.audio.primary=rpi
 ```
 
 **HDMI0:**
 ```
 # Audio
-persist.vendor.audio.hdmi.device=vc4hdmi0
-ro.hardware.audio.primary=rpi_hdmi
+persist.vendor.audio.hdmi.device=hdmi0
 ```
 
 **HDMI1:**
 ```
 # Audio
-persist.vendor.audio.hdmi.device=vc4hdmi1
-ro.hardware.audio.primary=rpi_hdmi
+persist.vendor.audio.hdmi.device=hdmi1
 ```
 
 **DAC:**
 ```
 # Audio
 persist.vendor.audio.device=dac
-ro.hardware.audio.primary=rpi
 ```
 
 To use GPIO audio DACs you also need to edit [device/brcm/rpi5/boot/config.txt](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/boot/config.txt) and enable driver for your audio DAC (e.g. Hifiberry DAC+) and interfaces it uses.
