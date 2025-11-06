@@ -48,11 +48,10 @@ PRODUCT_PACKAGES += \
 ```
 # TinyALSA utils
 PRODUCT_PACKAGES += \
-    tinycap \
-    tinyhostless \
-    tinymix \
-    tinypcminfo \
-    tinyplay
+    tinycap2 \
+    tinymix2 \
+    tinypcminfo2 \
+    tinyplay2
 ```
 
 ```
