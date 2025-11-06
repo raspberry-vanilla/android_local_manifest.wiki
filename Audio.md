@@ -13,13 +13,13 @@ persist.vendor.audio.device=jack
 **HDMI0:**
 ```
 # Audio
-persist.vendor.audio.hdmi.device=hdmi0
+persist.vendor.audio.device=hdmi0
 ```
 
 **HDMI1:**
 ```
 # Audio
-persist.vendor.audio.hdmi.device=hdmi1
+persist.vendor.audio.device=hdmi1
 ```
 
 **DAC:**
