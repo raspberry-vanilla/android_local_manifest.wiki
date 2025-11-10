@@ -17,8 +17,8 @@ dtparam=i2c_arm=on
 Edit [device/brcm/rpi5/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/vendor.prop) and change the following line.
 
 ```
-# Display
-debug.drm.mode.force=800x480
+# Graphics
+vendor.hwc.drm.force_mode=800x480
 ```
 
 Edit [device/brcm/rpi5/BoardConfig.mk](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/BoardConfig.mk) and change the following line.
@@ -49,8 +49,8 @@ dtparam=i2c_arm=on
 Edit [device/brcm/rpi5/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/vendor.prop) and change the following line.
 
 ```
-# Display
-debug.drm.mode.force=720x1280
+# Graphics
+vendor.hwc.drm.force_mode=720x1280
 ```
 
 Edit [device/brcm/rpi5/BoardConfig.mk](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/BoardConfig.mk) and change the following line.
