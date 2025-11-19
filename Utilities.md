@@ -12,7 +12,7 @@ curl -o .repo/local_manifests/manifest_utilities.xml -L https://raw.githubuserco
 repo sync
 ```
 
-Edit [device/brcm/rpi5/device.mk](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/device.mk) and add following lines to include the utilities.
+Edit [device/brcm/rpi5/device.mk](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/device.mk) and add the following lines to include the utilities.
 
 ```
 # ALSA utils
