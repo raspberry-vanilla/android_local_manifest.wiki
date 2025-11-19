@@ -10,3 +10,10 @@ persist.wm.debug.desktop_experience_devopts=1
 persist.wm.debug.desktop_mode_enforce_device_restrictions=false
 persist.wm.debug.force_desktop_first_on_default_display_for_testing=true
 ```
+
+You might also want to adjust the display density. Edit [device/brcm/rpi5/BoardConfig.mk](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/BoardConfig.mk) and change the following line.
+
+```
+# Display
+TARGET_SCREEN_DENSITY := 160
+```
