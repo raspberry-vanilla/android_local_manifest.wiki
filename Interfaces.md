@@ -1,6 +1,6 @@
 ### How to enable I2C, I2S, and SPI interfaces
 
-Edit [device/brcm/rpi5/boot/config.txt](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/boot/config.txt) and uncomment following lines under relevant sections.
+Edit [device/brcm/rpi5/boot/config.txt](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/boot/config.txt) and uncomment the following lines under relevant sections.
 
 **I2C:**
 ```
