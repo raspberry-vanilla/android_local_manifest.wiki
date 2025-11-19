@@ -2,7 +2,7 @@
 
 Any HDMI display should be disconnected when using the DSI display.
 
-Edit [device/brcm/rpi5/boot/config.txt](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/boot/config.txt) and uncomment following lines under relevant sections.
+Edit [device/brcm/rpi5/boot/config.txt](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/boot/config.txt) and uncomment the following lines under relevant sections.
 
 ```
 # Display panel
