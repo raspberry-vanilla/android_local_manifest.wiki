@@ -2,7 +2,7 @@
 
 On `rpi4` 3.5mm jack is used for audio output by default. On `rpi5` HDMI0 is used for audio output by default.
 
-Edit [device/brcm/rpi5/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/vendor.prop) and change/add the following lines to change the audio output device.
+Edit [device/brcm/rpi5/vendor.prop](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-17.0/vendor.prop) and change/add the following lines to change the audio output device.
 
 **3.5mm jack:**
 ```
@@ -28,7 +28,7 @@ persist.vendor.audio.device=hdmi1
 persist.vendor.audio.device=dac
 ```
 
-To use GPIO audio DACs you also need to edit [device/brcm/rpi5/boot/config.txt](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-16.0/boot/config.txt) and enable driver for your audio DAC (e.g. Hifiberry DAC+) and interfaces it uses.
+To use GPIO audio DACs you also need to edit [device/brcm/rpi5/boot/config.txt](https://github.com/raspberry-vanilla/android_device_brcm_rpi5/blob/android-17.0/boot/config.txt) and enable driver for your audio DAC (e.g. Hifiberry DAC+) and interfaces it uses.
 
 ```
 # Audio DAC
